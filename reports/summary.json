@@ -1,0 +1,56 @@
+{
+  "clean": {
+    "decision": "SHIP: significant improvement on the primary metric with guardrails intact.",
+    "lift": 0.05721110936733856,
+    "p": 0.003388576908372024,
+    "srm_p": 0.03766323314435016,
+    "prob_better": 0.99843,
+    "cuped_variance_reduction": 0.2717967639743941,
+    "secondary_p_raw": 0.0031000216047281097,
+    "secondary_p_cuped": 0.00012994528650294468
+  },
+  "broken": {
+    "decision": "STOP: sample ratio mismatch. Fix assignment/logging before reading any metric.",
+    "lift": 0.10380808436523603,
+    "srm_p": 9.769157483426128e-05
+  },
+  "peeking": [
+    {
+      "looks": 1,
+      "fixed": 0.04,
+      "peeking": 0.04,
+      "msprt": 0.0015
+    },
+    {
+      "looks": 2,
+      "fixed": 0.0495,
+      "peeking": 0.079,
+      "msprt": 0.0025
+    },
+    {
+      "looks": 5,
+      "fixed": 0.047,
+      "peeking": 0.1345,
+      "msprt": 0.004
+    },
+    {
+      "looks": 10,
+      "fixed": 0.0495,
+      "peeking": 0.191,
+      "msprt": 0.013
+    },
+    {
+      "looks": 20,
+      "fixed": 0.0505,
+      "peeking": 0.255,
+      "msprt": 0.0165
+    },
+    {
+      "looks": 50,
+      "fixed": 0.0445,
+      "peeking": 0.297,
+      "msprt": 0.019
+    }
+  ],
+  "sample_size_15pct_base_10pct_mde": 9257
+}
